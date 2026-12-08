@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PTE 报名流程与优惠券领取 | PTE Voucher</title>
+<meta name="description" content="2026 年 PTE 报名全流程中文图解：从 myPTE 注册、选考位到结算抵扣，附优惠券领取与使用步骤，最高立省 ¥270。" />
+<meta name="theme-color" content="#0A0A0B" />
+<meta property="og:title" content="PTE 报名流程与优惠券领取 | PTE Voucher" />
+<meta property="og:description" content="五步完成 PTE 报名，四步领券抵扣。全程中文说明，照着做就行。" />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230A0A0B'/%3E%3Ctext x='16' y='22' font-size='15' font-family='Georgia,serif' fill='%23C8A96A' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0A0A0B;
+    --ink-2:#101113;
+    --ink-3:#15161A;
+    --line:rgba(200,169,106,.18);
+    --line-soft:rgba(237,232,223,.09);
+    --gold:#C8A96A;
+    --gold-bright:#E3C88E;
+    --paper:#EDE8DF;
+    --muted:#8E8980;
+    --muted-2:#67635C;
+    --serif:"Instrument Serif","Songti SC","Source Han Serif SC",Georgia,"Times New Roman",serif;
+    --sans:"Inter","PingFang SC","HarmonyOS Sans SC",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+    --maxw:1120px;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    background:var(--ink);
+    color:var(--paper);
+    font-family:var(--sans);
+    font-weight:400;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:
+      radial-gradient(900px 500px at 78% -8%, rgba(200,169,106,.10), transparent 62%),
+      radial-gradient(700px 420px at 8% 12%, rgba(200,169,106,.05), transparent 60%);
+  }
+  .grain{
+    position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.035;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 28px;position:relative;z-index:2}
+  a{color:inherit;text-decoration:none}
+  em{font-family:var(--serif);font-style:italic;color:var(--gold-bright)}
+  ::selection{background:rgba(200,169,106,.28);color:#fff}
+
+  /* ---------- NAV ---------- */
+  .nav{
+    position:sticky;top:0;z-index:60;
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    background:rgba(10,10,11,.72);
+    border-bottom:1px solid var(--line-soft);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:11px;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+  .brand-mark{
+    width:26px;height:26px;border-radius:50%;border:1px solid var(--gold);
+    display:grid;place-items:center;font-family:var(--serif);font-size:14px;color:var(--gold-bright);line-height:1
+  }
+  .brand b{font-weight:600;letter-spacing:.2em;color:var(--paper)}
+  .brand-by{color:var(--muted-2);font-size:11px}
+  .nav-links{display:flex;align-items:center;gap:30px;font-size:13.5px;color:var(--muted)}
+  .nav-links a{position:relative;transition:color .25s}
+  .nav-links a:hover{color:var(--paper)}
+  .nav-links a::after{
+    content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--gold);transition:width .3s
+  }
+  .nav-links a:hover::after{width:100%}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;border-radius:999px;
+    padding:12px 24px;font-size:13.5px;font-weight:500;letter-spacing:.02em;
+    border:1px solid transparent;transition:transform .25s, background .25s, border-color .25s, color .25s;
+    white-space:nowrap;cursor:pointer
+  }
+  .btn-primary{background:linear-gradient(100deg,#D8BA7E,#C8A96A 55%,#B9955A);color:#17140E;box-shadow:0 10px 30px -12px rgba(200,169,106,.55)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 36px -12px rgba(200,169,106,.65)}
+  .btn-ghost{border-color:var(--line);color:var(--paper);background:rgba(255,255,255,.02)}
+  .btn-ghost:hover{border-color:rgba(200,169,106,.55);color:var(--gold-bright)}
+  .nav .btn{padding:10px 20px;font-size:12.5px}
+
+  /* ---------- HERO ---------- */
+  .hero{padding:96px 0 84px;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:center}
+  .kicker{
+    display:inline-flex;align-items:center;gap:12px;font-size:11px;letter-spacing:.26em;
+    text-transform:uppercase;color:var(--gold);margin-bottom:30px
+  }
+  .kicker::before{content:"";width:34px;height:1px;background:var(--gold);opacity:.7}
+  h1{
+    font-family:var(--serif);font-weight:400;font-size:clamp(44px,5.4vw,76px);
+    line-height:1.06;letter-spacing:-.015em;margin-bottom:26px
+  }
+  h1 em{font-size:1.02em}
+  .lede{font-size:15.5px;color:var(--muted);max-width:470px;line-height:1.85}
+  .lede strong{color:var(--paper);font-weight:500}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+  .hero-note{margin-top:22px;font-size:12px;color:var(--muted-2);display:flex;align-items:center;gap:8px}
+  .dot{width:5px;height:5px;border-radius:50%;background:var(--gold);opacity:.8;flex:none}
+
+  /* coupon card */
+  .coupon-stage{position:relative;display:flex;justify-content:flex-end;padding-right:8px}
+  .coupon-stage::after{
+    content:"";position:absolute;inset:auto 8% -34px 8%;height:70px;
+    background:radial-gradient(ellipse at center, rgba(200,169,106,.16), transparent 70%);
+    filter:blur(18px);z-index:-1
+  }
+  .coupon{
+    position:relative;width:100%;max-width:390px;
+    background:
+      linear-gradient(158deg, rgba(255,255,255,.055), rgba(255,255,255,.012) 46%, transparent),
+      var(--ink-3);
+    border:1px solid rgba(200,169,106,.30);
+    border-radius:22px;
+    padding:32px 32px 26px;
+    transform:rotate(-2.4deg);
+    box-shadow:0 40px 80px -40px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,255,255,.06);
+    overflow:hidden;
+  }
+  .coupon::before{
+    content:"";position:absolute;top:-60%;left:-30%;width:80%;height:160%;
+    background:linear-gradient(100deg,transparent,rgba(255,255,255,.07),transparent);
+    transform:rotate(12deg);pointer-events:none
+  }
+  .c-top{display:flex;justify-content:space-between;align-items:flex-start;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+  .c-top b{color:var(--gold);font-weight:500;letter-spacing:.22em}
+  .c-off{font-family:var(--serif);font-size:62px;line-height:1;color:var(--gold-bright);margin:22px 0 6px;letter-spacing:-.02em}
+  .c-off small{font-family:var(--sans);font-size:13px;letter-spacing:.18em;color:var(--paper);margin-left:10px;text-transform:uppercase;vertical-align:12px}
+  .c-sub{font-size:12.5px;color:var(--muted)}
+  .perf{position:relative;margin:26px -32px 22px;border-top:1px dashed rgba(237,232,223,.18)}
+  .perf::before,.perf::after{
+    content:"";position:absolute;top:-13px;width:26px;height:26px;border-radius:50%;
+    background:var(--ink);border:1px solid rgba(200,169,106,.30)
+  }
+  .perf::before{left:-14px}
+  .perf::after{right:-14px}
+  .c-row{display:flex;justify-content:space-between;gap:12px;font-size:12.5px;color:var(--muted);padding:5px 0}
+  .c-row b{color:var(--paper);font-weight:500}
+  .c-code{
+    margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;
+    border:1px dashed rgba(200,169,106,.36);border-radius:12px;padding:12px 14px;
+    background:rgba(200,169,106,.05)
+  }
+  .c-code span{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;letter-spacing:.13em;color:var(--gold-bright)}
+  .c-code button{
+    background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;
+    font-size:11px;padding:5px 11px;cursor:pointer;font-family:var(--sans);transition:.25s
+  }
+  .c-code button:hover{color:var(--gold-bright);border-color:rgba(200,169,106,.55)}
+  .c-foot{margin-top:14px;font-size:10.5px;color:var(--muted-2);letter-spacing:.02em}
+
+  /* ---------- MARQUEE ---------- */
+  .strip{border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);background:rgba(255,255,255,.012)}
+  .strip-inner{display:grid;grid-template-columns:repeat(4,1fr);divide:1px}
+  .stat{padding:26px 10px;text-align:center;position:relative}
+  .stat + .stat::before{content:"";position:absolute;left:0;top:22%;height:56%;width:1px;background:var(--line-soft)}
+  .stat b{display:block;font-family:var(--serif);font-size:30px;color:var(--paper);line-height:1.2}
+  .stat span{font-size:11.5px;letter-spacing:.12em;color:var(--muted-2);text-transform:uppercase}
+
+  /* ---------- SECTION ---------- */
+  section{padding:100px 0;scroll-margin-top:72px}
+  .sec-head{max-width:640px;margin-bottom:56px}
+  .sec-no{font-size:11px;letter-spacing:.28em;color:var(--gold);text-transform:uppercase;margin-bottom:16px}
+  h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.2;letter-spacing:-.01em}
+  h2 em{color:var(--gold-bright)}
+  .sec-sub{margin-top:16px;color:var(--muted);font-size:14.5px;max-width:560px}
+
+  /* steps */
+  .steps{display:grid;gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);border-radius:18px;overflow:hidden}
+  .step{
+    background:var(--ink);display:grid;grid-template-columns:110px 1fr;gap:28px;
+    padding:34px 34px 34px 30px;transition:background .3s
+  }
+  .step:hover{background:var(--ink-2)}
+  .step-no{
+    font-family:var(--serif);font-size:38px;line-height:1;color:rgba(200,169,106,.40);padding-top:2px
+  }
+  .step-body h3{font-size:16.5px;font-weight:600;letter-spacing:.01em;margin-bottom:9px}
+  .step-body p{font-size:13.8px;color:var(--muted);line-height:1.85;max-width:760px}
+  .step-body p b{color:var(--paper);font-weight:500}
+  .tag{
+    display:inline-block;font-size:11.5px;line-height:1.5;letter-spacing:.06em;
+    color:var(--gold);border:1px solid var(--line);border-radius:999px;padding:3px 12px;margin-bottom:14px
+  }
+  .warn{color:#D8A25A}
+
+  /* voucher section */
+  .voucher-band{background:linear-gradient(180deg, rgba(200,169,106,.045), transparent 45%);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+  .v-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+  .v-list{display:grid;gap:0}
+  .v-item{display:grid;grid-template-columns:42px 1fr;gap:20px;padding:26px 0;border-bottom:1px solid var(--line-soft)}
+  .v-item:first-child{padding-top:0}
+  .v-item:last-child{border-bottom:0;padding-bottom:0}
+  .v-num{
+    width:42px;height:42px;border-radius:50%;border:1px solid rgba(200,169,106,.35);
+    display:grid;place-items:center;font-family:var(--serif);font-size:16px;color:var(--gold-bright);flex:none
+  }
+  .v-item h3{font-size:16px;font-weight:600;margin-bottom:8px}
+  .v-item p{font-size:13.6px;color:var(--muted);line-height:1.85}
+  .v-item p b{color:var(--paper);font-weight:500}
+  .kbd{
+    font-family:ui-monospace,Menlo,monospace;font-size:12px;background:rgba(200,169,106,.09);
+    border:1px solid var(--line);border-radius:5px;padding:1px 7px;color:var(--gold-bright);white-space:nowrap
+  }
+
+  .calc{
+    background:var(--ink-2);border:1px solid var(--line);border-radius:20px;padding:32px;
+    position:relative;overflow:hidden
+  }
+  .calc::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(500px 220px at 100% 0, rgba(200,169,106,.09), transparent 65%)}
+  .calc h3{font-family:var(--serif);font-size:24px;font-weight:400;margin-bottom:6px}
+  .calc .hint{font-size:12px;color:var(--muted-2);margin-bottom:26px}
+  .field{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:13px 0;border-bottom:1px solid var(--line-soft);position:relative;z-index:1}
+  .field label{font-size:13px;color:var(--muted)}
+  .field select{
+    background:var(--ink-3);border:1px solid var(--line-soft);color:var(--paper);
+    border-radius:8px;padding:7px 11px;font-size:12.5px;font-family:var(--sans);outline:none;cursor:pointer
+  }
+  .field select:focus{border-color:rgba(200,169,106,.5)}
+  .stepper{display:flex;align-items:center;gap:2px;border:1px solid var(--line-soft);border-radius:8px;overflow:hidden}
+  .stepper button{
+    width:30px;height:30px;background:var(--ink-3);border:0;color:var(--muted);font-size:15px;cursor:pointer;transition:.2s
+  }
+  .stepper button:hover{color:var(--gold-bright);background:rgba(200,169,106,.1)}
+  .stepper span{width:34px;text-align:center;font-size:13px;color:var(--paper)}
+  .calc-out{margin-top:26px;padding-top:22px;border-top:1px solid var(--line);position:relative;z-index:1}
+  .out-line{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);padding:5px 0}
+  .out-line s{color:var(--muted-2)}
+  .out-total{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line-soft)}
+  .out-total span{font-size:13px;color:var(--muted);letter-spacing:.04em}
+  .out-total b{font-family:var(--serif);font-size:40px;color:var(--gold-bright);line-height:1;font-weight:400}
+  .out-save{margin-top:10px;font-size:12.5px;color:var(--muted);text-align:right}
+  .out-save b{color:#7FB77E;font-weight:600}
+
+  /* final cta */
+  .final{
+    text-align:center;padding:110px 0 120px;border-top:1px solid var(--line-soft);
+    background:radial-gradient(700px 380px at 50% 0, rgba(200,169,106,.09), transparent 70%)
+  }
+  .final h2{font-size:clamp(32px,4.4vw,56px);margin-bottom:18px}
+  .final p{color:var(--muted);font-size:14.5px;margin-bottom:34px}
+  .final .hero-cta{justify-content:center;margin-top:0}
+
+  /* faq */
+  .faq-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:64px;align-items:start}
+  .faq-grid h2{position:sticky;top:100px}
+  details{border-bottom:1px solid var(--line-soft);padding:4px 0}
+  details summary{
+    list-style:none;cursor:pointer;padding:20px 34px 20px 0;position:relative;
+    font-size:15px;font-weight:500;color:var(--paper);transition:color .25s
+  }
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{
+    content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);
+    font-family:var(--serif);font-size:22px;color:var(--gold);font-weight:400;transition:transform .3s
+  }
+  details[open] summary::after{content:"–"}
+  details summary:hover{color:var(--gold-bright)}
+  details p{padding:0 40px 22px 0;font-size:13.8px;color:var(--muted);line-height:1.9}
+  details p b{color:var(--paper);font-weight:500}
+
+  /* footer */
+  footer{border-top:1px solid var(--line-soft);padding:46px 0 54px;background:#08080A}
+  .f-inner{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:flex-start}
+  .f-brand{max-width:420px}
+  .f-brand .brand{margin-bottom:14px}
+  .f-brand p{font-size:12px;color:var(--muted-2);line-height:1.9}
+  .f-links{display:flex;gap:48px;flex-wrap:wrap}
+  .f-col span{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-2);margin-bottom:12px}
+  .f-col a{display:block;font-size:12.5px;color:var(--muted);padding:4px 0;transition:color .25s}
+  .f-col a:hover{color:var(--gold-bright)}
+  .f-bottom{margin-top:38px;padding-top:20px;border-top:1px solid rgba(237,232,223,.06);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:11.5px;color:var(--muted-2)}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.3,1), transform .8s cubic-bezier(.2,.7,.3,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+  @media(max-width:900px){
+    .hero{padding:60px 0 56px}
+    .hero-grid{grid-template-columns:1fr;gap:52px}
+    h1{font-size:clamp(38px,9vw,54px)}
+    .hero-cta{margin-top:28px}
+    .coupon-stage{justify-content:center;padding-right:0}
+    .coupon{transform:rotate(-1.6deg)}
+    .nav-links{display:none}
+    section{padding:72px 0}
+    .step{grid-template-columns:66px 1fr;gap:16px;padding:26px 22px}
+    .step-no{font-size:30px}
+    .v-grid,.faq-grid{grid-template-columns:1fr;gap:40px}
+    .faq-grid h2{position:static}
+    .strip-inner{grid-template-columns:1fr 1fr}
+    .stat:nth-child(3)::before{display:none}
+    .stat:nth-child(3),.stat:nth-child(4){border-top:1px solid var(--line-soft)}
+    .stat{padding:22px 6px}
+    .stat b{font-size:24px}
+    .calc{padding:24px}
+  }
+  @media(max-width:520px){
+    .wrap{padding:0 20px}
+    .brand-by{display:none}
+    .sec-head{margin-bottom:38px}
+    .step-body p{font-size:13px}
+    .hero-note{font-size:11px}
+    .c-off{font-size:52px}
+  }
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">P</span>
+      <b>PTE VOUCHER</b>
+      <span class="brand-by">by 优秀PTE</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#flow">报名流程</a>
+      <a href="#voucher">领券流程</a>
+      <a href="#calc">省多少</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a class="btn btn-primary" href="#voucher">领取优惠券</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker reveal">2026 · 中国大陆考区</div>
+        <h1 class="reveal d1">报名 PTE，<br><em>不必</em>付全价。</h1>
+        <p class="lede reveal d2">
+          从 myPTE 账号注册、挑选考位，到结算页填入优惠码抵扣——<strong>五步完成报名，四步领到折扣</strong>。
+          全程中文拆解，照着做就行，不用再猜那个全英文的支付页面在问什么。
+        </p>
+        <div class="hero-cta reveal d3">
+          <a class="btn btn-primary" href="#voucher">领取优惠券 →</a>
+          <a class="btn btn-ghost" href="#flow">查看报名流程</a>
+        </div>
+        <p class="hero-note reveal d3"><i class="dot"></i>官方价 ¥2,252 起 · 优惠后最低约 ¥1,982 · 以结算页实际生效为准</p>
+      </div>
+
+      <div class="coupon-stage reveal d2">
+        <div class="coupon">
+          <div class="c-top"><b>PTE ACADEMIC VOUCHER</b><span>2026</span></div>
+          <div class="c-off">88<small>折 / off</small></div>
+          <div class="c-sub">单次报名最高立省 ¥270</div>
+          <div class="perf"></div>
+          <div class="c-row"><span>适用考试</span><b>Academic / UKVI / Core</b></div>
+          <div class="c-row"><span>使用方式</span><b>结算页 Promo code</b></div>
+          <div class="c-row"><span>有效期</span><b>每月更新 · 领后 7 天内使用</b></div>
+          <div class="c-code">
+            <span id="codeText">YSPTE-88</span>
+            <button id="copyBtn" type="button">复制</button>
+          </div>
+          <p class="c-foot">示例码，实际优惠码由发放渠道提供，一码仅限一单一次。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="strip">
+    <div class="wrap strip-inner">
+      <div class="stat"><b>48h</b><span>通常出分时间</span></div>
+      <div class="stat"><b>3,500+</b><span>认可院校机构</span></div>
+      <div class="stat"><b>365</b><span>天全年开考</span></div>
+      <div class="stat"><b>¥270</b><span>单次最高可省</span></div>
+    </div>
+  </div>
+
+  <!-- FLOW -->
+  <section id="flow">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="sec-no">Part 01 — Booking</div>
+        <h2>五步，把考位<em>锁下来</em></h2>
+        <p class="sec-sub">PTE 官网报名全程英文界面，但真正要填的信息并不多。按下面的顺序走，注意那几个容易填错的字段。</p>
+      </div>
+
+      <div class="steps reveal d1">
+        <article class="step">
+          <div class="step-no">01</div>
+          <div class="step-body">
+            <span class="tag">先做决定</span>
+            <h3>确认考试类型</h3>
+            <p>留学、移民、工签对应的考试不一样：<b>PTE Academic</b> 用于留学 / 移民 / 工作；<b>PTE Academic UKVI</b> 用于英国签证及移民；<b>PTE Core</b> 主要面向加拿大工签与移民；<b>PTE Home</b> 用于英国家庭签证与定居。类型选错，成绩单无法用于你的申请。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="step-no">02</div>
+          <div class="step-body">
+            <span class="tag">账号</span>
+            <h3>创建 myPTE 账号</h3>
+            <p>打开 <b>pearsonpte.com.cn</b> 点击「立即报考」，进入英文站点后点 Sign in → Create account。填写 <b>First name（名）</b>与 <b>Last / family name（姓）</b>，务必与护照或身份证<b>逐字一致</b>；证件无姓氏时，姓氏栏填一个英文句点「.」。一人只能有一个 myPTE 账号，18 岁以下需监护人同意。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="step-no">03</div>
+          <div class="step-body">
+            <span class="tag">选考位</span>
+            <h3>完善资料，选考点与时间</h3>
+            <p>补全 Complete profile（居住国、地址、电话），然后选择目标国家与考试目的。系统会匹配就近考点，可查看<b>未来约 6 个月</b>的考位；想换城市点 Find another test centre。选定日期与场次后点 <b>Book this appointment</b> 锁定考位。中国大陆目前全年开考，最快可报 24 小时后的场次。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="step-no">04</div>
+          <div class="step-body">
+            <span class="tag">关键一步</span>
+            <h3>结算页填入优惠码</h3>
+            <p>进入 checkout 后，在 <b>Promo code / Voucher code</b> 输入框粘贴你的优惠码并点 Apply，确认<b>应付总额已下降</b>再付款。中国大陆考区自 2026 年 3 月起支持<b>支付宝、微信、信用卡</b>，且采用固定人民币价格：Academic / UKVI / Core 为 <b>¥2,252</b>，Home 为 <b>¥1,918</b>，不再随汇率浮动。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="step-no">05</div>
+          <div class="step-body">
+            <span class="tag">收尾</span>
+            <h3>核对信息并保存凭证</h3>
+            <p>点 Submit order 后页面出现 <b>“You are booked!”</b>，请立即截图，并确认邮箱收到报名确认信（含时间、考点地址）。一天内未收到请查垃圾邮件。考试当天带<b>与报名信息完全一致的有效证件原件</b>，否则将被拒绝入场且不予退款。成绩通常在 <b>48 小时内</b>出，可免费无限次送分。</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="sec-sub reveal d2" style="margin-top:26px;font-size:12.5px;color:var(--muted-2)">
+        改期与退考：开考前 14 天以上可免费改期或退考；提前 8–14 天退考收取 50% 费用；提前 7 天内不退费。政策以官网考生须知为准。
+      </p>
+    </div>
+  </section>
+
+  <!-- VOUCHER -->
+  <section id="voucher" class="voucher-band">
+    <div class="wrap v-grid">
+      <div class="reveal">
+        <div class="sec-no">Part 02 — Voucher</div>
+        <h2>领券，只要<em>四步</em></h2>
+        <p class="sec-sub">优惠码不是「代报名」，它只是一串在官方结算页生效的折扣码。你自己报名，自己付款，折扣直接减在总价上。</p>
+
+        <div class="v-list" style="margin-top:38px">
+          <div class="v-item">
+            <div class="v-num">1</div>
+            <div>
+              <h3>填写领取信息</h3>
+              <p>留下姓名、考试类型与计划考试月份。信息用于匹配当月可用的折扣码——不同月份、不同考试类型的折扣力度会变，先确认再领。</p>
+            </div>
+          </div>
+          <div class="v-item">
+            <div class="v-num">2</div>
+            <div>
+              <h3>拿到专属优惠码</h3>
+              <p>你会收到一串 8–12 位的字母数字码。它<b>一码一单</b>，请在有效期内使用；过期或已被使用的码在结算页会提示无效，需要重新领取。</p>
+            </div>
+          </div>
+          <div class="v-item">
+            <div class="v-num">3</div>
+            <div>
+              <h3>先选考位，再进结算</h3>
+              <p>优惠码只能在<b>支付页</b>使用，不能抵扣已付款订单。所以顺序是：选好考点与场次 → Book this appointment → 进入 checkout → 在 <span class="kbd">Promo code</span> 框粘贴 → Apply。</p>
+            </div>
+          </div>
+          <div class="v-item">
+            <div class="v-num">4</div>
+            <div>
+              <h3>确认金额下降后再付款</h3>
+              <p>点 Apply 后核对「折扣金额」与「应付总额」两行数字，确认无误再提交订单。<b>付款完成后无法补用优惠码</b>，也不能与其他促销叠加。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="calc reveal d2" id="calc">
+        <h3>算一下能省多少</h3>
+        <p class="hint">按官方人民币价估算，实际以结算页为准</p>
+
+        <div class="field">
+          <label for="testType">考试类型</label>
+          <select id="testType">
+            <option value="2252">PTE Academic · ¥2,252</option>
+            <option value="2252">PTE Academic UKVI · ¥2,252</option>
+            <option value="2252">PTE Core · ¥2,252</option>
+            <option value="1918">PTE Home · ¥1,918</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="rate">优惠力度</label>
+          <select id="rate">
+            <option value="0.88">88 折</option>
+            <option value="0.9">9 折</option>
+            <option value="0.85">85 折</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>考试次数</label>
+          <div class="stepper">
+            <button type="button" id="minus" aria-label="减少">−</button>
+            <span id="countView">1</span>
+            <button type="button" id="plus" aria-label="增加">+</button>
+          </div>
+        </div>
+
+        <div class="calc-out">
+          <div class="out-line"><span>单次原价</span><span id="unitPrice">¥2,252</span></div>
+          <div class="out-line"><span>优惠后单价</span><span id="unitDisc">¥1,981.76</span></div>
+          <div class="out-total">
+            <span>合计应付</span>
+            <b id="total">¥1,981.76</b>
+          </div>
+          <div class="out-save">比原价 <s id="origTotal">¥2,252</s> 少付 <b id="saved">¥270.24</b></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap faq-grid">
+      <div class="reveal">
+        <div class="sec-no">Part 03 — FAQ</div>
+        <h2>报名前，<br>先看这几条</h2>
+        <p class="sec-sub">关于优惠码、改期、出分的高频疑问。</p>
+      </div>
+
+      <div class="reveal d1">
+        <details open>
+          <summary>优惠码可以在官网自己报名时用吗？</summary>
+          <p>可以。优惠码就是官方结算页的折扣码，你自己注册、自己选考位、自己付款，在 <b>Promo code</b> 输入框使用即可，不需要把账号交给任何人。任何索要 myPTE 账号密码、承诺「保分」或「不用考试出成绩」的，都是骗局。</p>
+        </details>
+        <details>
+          <summary>一次考试能用几次优惠码？能叠加吗？</summary>
+          <p>一单一码，一次考试对应一个优惠码。通常<b>不可与其他促销叠加</b>，也不能拆分使用。如果结算页提示无效，先确认码未过期、未被使用，且考试类型在适用范围（Academic / UKVI / Core）。</p>
+        </details>
+        <details>
+          <summary>报名后想改期或退考，怎么算钱？</summary>
+          <p>开考前 <b>14 天以上</b>：可免费改期或退考；<b>提前 8–14 天</b>：退考收取 50% 费用；<b>提前 7 天内</b>：不退费。改期需在 myPTE 账号内操作，具体以官网考生须知的最新条款为准。使用优惠码付款的订单，退款金额以实际支付金额为基数。</p>
+        </details>
+        <details>
+          <summary>多久出分？可以送分给多所学校吗？</summary>
+          <p>通常 <b>48 小时内</b>出成绩，多数考生 2 天内就能收到。成绩单可通过 myPTE 账号<b>免费、无限次</b>发送给院校和机构，不需要额外付费加急。</p>
+        </details>
+        <details>
+          <summary>PTE Academic UKVI 也能用这个优惠吗？</summary>
+          <p>可以，适用 PTE Academic、PTE Academic UKVI 与 PTE Core。PTE Home 的折扣结构不同，领取前请单独确认。所有折扣均以结算页实际生效金额为准。</p>
+        </details>
+        <details>
+          <summary>这个页面是培生官方页面吗？</summary>
+          <p>不是。本页由第三方整理，报名流程、价格与政策信息参考培生 PTE 官方帮助中心与官网公告，<b>最终以 pearsonpte.com.cn 结算页与官方条款为准</b>。我们不代办报名，也不承诺任何分数。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="final">
+    <div class="wrap reveal">
+      <div class="sec-no" style="justify-content:center">Ready when you are</div>
+      <h2>考位不等人，<br>价格可以<em>谈一谈</em>。</h2>
+      <p>先领码，再报名。省下的那两百多，够买两套模考。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://pte.youshowedu.com" target="_blank" rel="noopener">去优秀PTE 领券 →</a>
+        <a class="btn btn-ghost" href="#flow">再看一遍流程</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-inner">
+      <div class="f-brand">
+        <div class="brand"><span class="brand-mark">P</span><b>PTE VOUCHER</b></div>
+        <p>一个把 PTE 报名流程讲清楚的小站。非培生官方页面，不代办报名、不承诺分数，所有价格与政策以 pearsonpte.com.cn 官方结算页为准。</p>
+      </div>
+      <div class="f-links">
+        <div class="f-col">
+          <span>本页</span>
+          <a href="#flow">报名流程</a>
+          <a href="#voucher">领券流程</a>
+          <a href="#calc">费用估算</a>
+          <a href="#faq">常见问题</a>
+        </div>
+        <div class="f-col">
+          <span>官方</span>
+          <a href="https://www.pearsonpte.com.cn/" target="_blank" rel="noopener">PTE 中文官网</a>
+          <a href="https://pearsonpte.com.cn/help-center/booking-managing-test" target="_blank" rel="noopener">报名帮助中心</a>
+        </div>
+        <div class="f-col">
+          <span>更多</span>
+          <a href="https://pte.youshowedu.com" target="_blank" rel="noopener">优秀PTE 模考</a>
+          <a href="https://github.com/rico-c/PTE-Voucher" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span id="year">2026</span> PTE Voucher · 信息整理，非官方</span>
+      <span>Built for GitHub Pages</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* year */
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* reveal on scroll */
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  /* copy voucher code */
+  const copyBtn = document.getElementById('copyBtn');
+  const codeText = document.getElementById('codeText');
+  copyBtn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(codeText.textContent.trim());
+      copyBtn.textContent = '已复制';
+    } catch (err) {
+      const r = document.createRange();
+      r.selectNodeContents(codeText);
+      const sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(r);
+      copyBtn.textContent = '请手动复制';
+    }
+    setTimeout(() => copyBtn.textContent = '复制', 1800);
+  });
+
+  /* calculator */
+  const typeEl = document.getElementById('testType');
+  const rateEl = document.getElementById('rate');
+  const countView = document.getElementById('countView');
+  const plus = document.getElementById('plus');
+  const minus = document.getElementById('minus');
+  const unitPrice = document.getElementById('unitPrice');
+  const unitDisc = document.getElementById('unitDisc');
+  const total = document.getElementById('total');
+  const origTotal = document.getElementById('origTotal');
+  const saved = document.getElementById('saved');
+  let count = 1;
+
+  const money = (n) => '¥' + n.toLocaleString('zh-CN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+  function render() {
+    const price = Number(typeEl.value);
+    const rate = Number(rateEl.value);
+    const disc = price * rate;
+    unitPrice.textContent = money(price);
+    unitDisc.textContent = money(disc);
+    total.textContent = money(disc * count);
+    origTotal.textContent = money(price * count);
+    saved.textContent = money(price * count - disc * count);
+    countView.textContent = count;
+    plus.disabled = count >= 5;
+    minus.disabled = count <= 1;
+  }
+  plus.addEventListener('click', () => { if (count < 5) { count++; render(); } });
+  minus.addEventListener('click', () => { if (count > 1) { count--; render(); } });
+  typeEl.addEventListener('change', render);
+  rateEl.addEventListener('change', render);
+  render();
+</script>
+</body>
+</html>
