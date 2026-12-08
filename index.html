@@ -4,10 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>PTE 报名流程与优惠券领取 | PTE Voucher</title>
-<meta name="description" content="2026 年 PTE 报名全流程中文图解：从 myPTE 注册、选考位到结算抵扣，附优惠券领取与使用步骤，最高立省 ¥270。" />
+<meta name="description" content="2026 年 PTE 报名全流程中文图解：从 myPTE 注册、选考位到结算页填优惠码，微信扫码领取 88 折报名优惠码，单次最高立省 ¥270。" />
 <meta name="theme-color" content="#0A0A0B" />
 <meta property="og:title" content="PTE 报名流程与优惠券领取 | PTE Voucher" />
-<meta property="og:description" content="五步完成 PTE 报名，四步领券抵扣。全程中文说明，照着做就行。" />
+<meta property="og:description" content="五步完成 PTE 报名，微信扫码领 88 折优惠码。全程中文说明，照着做就行。" />
 <meta property="og:type" content="website" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230A0A0B'/%3E%3Ctext x='16' y='22' font-size='15' font-family='Georgia,serif' fill='%23C8A96A' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -147,17 +147,16 @@
   .perf::after{right:-14px}
   .c-row{display:flex;justify-content:space-between;gap:12px;font-size:12.5px;color:var(--muted);padding:5px 0}
   .c-row b{color:var(--paper);font-weight:500}
-  .c-code{
-    margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;
-    border:1px dashed rgba(200,169,106,.36);border-radius:12px;padding:12px 14px;
-    background:rgba(200,169,106,.05)
+  .c-claim{
+    margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px;
+    border:1px solid rgba(200,169,106,.42);border-radius:12px;padding:12px 15px;
+    background:rgba(200,169,106,.07);transition:background .25s, border-color .25s
   }
-  .c-code span{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;letter-spacing:.13em;color:var(--gold-bright)}
-  .c-code button{
-    background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;
-    font-size:11px;padding:5px 11px;cursor:pointer;font-family:var(--sans);transition:.25s
-  }
-  .c-code button:hover{color:var(--gold-bright);border-color:rgba(200,169,106,.55)}
+  .c-claim:hover{background:rgba(200,169,106,.13);border-color:rgba(200,169,106,.7)}
+  .c-claim span{font-size:12.5px;letter-spacing:.04em;color:var(--gold-bright)}
+  .c-claim b{font-size:12.5px;font-weight:500;color:var(--paper);display:inline-flex;align-items:center;gap:7px}
+  .c-claim i{font-style:normal;color:var(--gold);transition:transform .25s}
+  .c-claim:hover i{transform:translateX(3px)}
   .c-foot{margin-top:14px;font-size:10.5px;color:var(--muted-2);letter-spacing:.02em}
 
   /* ---------- MARQUEE ---------- */
@@ -194,6 +193,33 @@
     color:var(--gold);border:1px solid var(--line);border-radius:999px;padding:3px 12px;margin-bottom:14px
   }
   .warn{color:#D8A25A}
+
+  /* claim / qr */
+  .claim-band{background:linear-gradient(180deg, rgba(200,169,106,.05), transparent 55%);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+  .claim-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:72px;align-items:center}
+  .svc{list-style:none;display:grid;gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);border-radius:14px;overflow:hidden;margin-top:32px}
+  .svc li{background:var(--ink);padding:18px 20px}
+  .svc li b{display:block;font-size:13.5px;font-weight:600;color:var(--paper);margin-bottom:5px;letter-spacing:.01em}
+  .svc li span{font-size:12.8px;color:var(--muted);line-height:1.7;display:block}
+  .claim-note{display:flex;gap:14px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line-soft)}
+  .claim-note em{font-family:var(--sans);font-style:normal;font-size:10.5px;letter-spacing:.18em;color:var(--gold);flex:none;padding-top:3px}
+  .claim-note p{font-size:12.5px;color:var(--muted);line-height:1.8;max-width:430px}
+
+  .qr-card{
+    margin:0 0 0 auto;width:100%;max-width:340px;
+    background:var(--ink-3);border:1px solid rgba(200,169,106,.26);border-radius:20px;
+    padding:16px 16px 20px;transform:rotate(1.4deg);position:relative;
+    box-shadow:0 34px 70px -40px rgba(0,0,0,.95), inset 0 1px 0 rgba(255,255,255,.05)
+  }
+  .qr-card::after{
+    content:"";position:absolute;inset:auto 12% -28px 12%;height:56px;z-index:-1;
+    background:radial-gradient(ellipse at center, rgba(200,169,106,.28), transparent 72%);filter:blur(16px)
+  }
+  .qr-frame{border-radius:11px;overflow:hidden;background:#0B6BE0;line-height:0}
+  .qr-frame img{width:100%;height:auto;display:block}
+  .qr-card figcaption{padding:16px 4px 0;text-align:center}
+  .qr-card figcaption b{display:block;font-size:13.5px;font-weight:500;color:var(--gold-bright);letter-spacing:.02em;margin-bottom:6px}
+  .qr-card figcaption span{font-size:11.8px;color:var(--muted);letter-spacing:.02em}
 
   /* voucher section */
   .voucher-band{background:linear-gradient(180deg, rgba(200,169,106,.045), transparent 45%);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
@@ -297,7 +323,8 @@
     section{padding:72px 0}
     .step{grid-template-columns:66px 1fr;gap:16px;padding:26px 22px}
     .step-no{font-size:30px}
-    .v-grid,.faq-grid{grid-template-columns:1fr;gap:40px}
+    .v-grid,.faq-grid,.claim-grid{grid-template-columns:1fr;gap:44px}
+    .qr-card{margin:0 auto;max-width:320px}
     .faq-grid h2{position:static}
     .strip-inner{grid-template-columns:1fr 1fr}
     .stat:nth-child(3)::before{display:none}
@@ -332,7 +359,7 @@
       <a href="#calc">省多少</a>
       <a href="#faq">常见问题</a>
     </nav>
-    <a class="btn btn-primary" href="#voucher">领取优惠券</a>
+    <a class="btn btn-primary" href="#claim">领取优惠券</a>
   </div>
 </header>
 
@@ -342,17 +369,17 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <div class="kicker reveal">2026 · 中国大陆考区</div>
+        <div class="kicker reveal">2026 · 中国地区（含港澳台）</div>
         <h1 class="reveal d1">报名 PTE，<br><em>不必</em>付全价。</h1>
         <p class="lede reveal d2">
-          从 myPTE 账号注册、挑选考位，到结算页填入优惠码抵扣——<strong>五步完成报名，四步领到折扣</strong>。
+          从 myPTE 账号注册、挑选考位，到结算页填入优惠码抵扣——<strong>五步完成报名，扫一次码拿到 88 折</strong>。
           全程中文拆解，照着做就行，不用再猜那个全英文的支付页面在问什么。
         </p>
         <div class="hero-cta reveal d3">
-          <a class="btn btn-primary" href="#voucher">领取优惠券 →</a>
+          <a class="btn btn-primary" href="#claim">领取优惠券 →</a>
           <a class="btn btn-ghost" href="#flow">查看报名流程</a>
         </div>
-        <p class="hero-note reveal d3"><i class="dot"></i>官方价 ¥2,252 起 · 优惠后最低约 ¥1,982 · 以结算页实际生效为准</p>
+        <p class="hero-note reveal d3"><i class="dot"></i>官方价 ¥2,252 起 · 88 折后约 ¥1,982 · 领码不收费，以结算页实际生效为准</p>
       </div>
 
       <div class="coupon-stage reveal d2">
@@ -362,13 +389,13 @@
           <div class="c-sub">单次报名最高立省 ¥270</div>
           <div class="perf"></div>
           <div class="c-row"><span>适用考试</span><b>Academic / UKVI / Core</b></div>
-          <div class="c-row"><span>使用方式</span><b>结算页 Promo code</b></div>
-          <div class="c-row"><span>有效期</span><b>每月更新 · 领后 7 天内使用</b></div>
-          <div class="c-code">
-            <span id="codeText">YSPTE-88</span>
-            <button id="copyBtn" type="button">复制</button>
-          </div>
-          <p class="c-foot">示例码，实际优惠码由发放渠道提供，一码仅限一单一次。</p>
+          <div class="c-row"><span>适用地区</span><b>中国地区（含港澳台）考点</b></div>
+          <div class="c-row"><span>领取方式</span><b>微信扫码 · 不收费</b></div>
+          <a class="c-claim" href="#claim">
+            <span>88 折优惠码</span>
+            <b>扫码领取 <i>→</i></b>
+          </a>
+          <p class="c-foot">领码不收费 · 报名指导与备考辅导同样免费</p>
         </div>
       </div>
     </div>
@@ -407,7 +434,7 @@
           <div class="step-body">
             <span class="tag">账号</span>
             <h3>创建 myPTE 账号</h3>
-            <p>打开 <b>pearsonpte.com.cn</b> 点击「立即报考」，进入英文站点后点 Sign in → Create account。填写 <b>First name（名）</b>与 <b>Last / family name（姓）</b>，务必与护照或身份证<b>逐字一致</b>；证件无姓氏时，姓氏栏填一个英文句点「.」。一人只能有一个 myPTE 账号，18 岁以下需监护人同意。</p>
+            <p>打开 <b>pearsonpte.com.cn</b> 点击「立即报考」，进入英文站点后点 Sign in → Create account。填写 <b>First name（名）</b>与 <b>Last / family name（姓）</b>、生日、国籍，务必与考试当天携带的<b>护照</b>（或身份证）<b>逐字一致</b>；证件无姓氏时，姓氏栏填一个英文句点「.」。邮箱会收到验证信，按提示设密码即完成。一人只能有一个账号，18 岁以下需监护人同意。</p>
           </div>
         </article>
         <article class="step">
@@ -415,7 +442,7 @@
           <div class="step-body">
             <span class="tag">选考位</span>
             <h3>完善资料，选考点与时间</h3>
-            <p>补全 Complete profile（居住国、地址、电话），然后选择目标国家与考试目的。系统会匹配就近考点，可查看<b>未来约 6 个月</b>的考位；想换城市点 Find another test centre。选定日期与场次后点 <b>Book this appointment</b> 锁定考位。中国大陆目前全年开考，最快可报 24 小时后的场次。</p>
+            <p>补全 Complete profile（居住国、地址、电话），然后选择目标国家与考试目的、阅读考试条款。输入城市（如北京、上海、广州）可查看<b>未来约 6 个月</b>的考位，想换城市点 Find another test centre。选定日期与场次，核对考点地址后点 <b>Book</b> 锁定考位。全年开考，最快可报 24 小时后的场次。</p>
           </div>
         </article>
         <article class="step">
@@ -423,7 +450,7 @@
           <div class="step-body">
             <span class="tag">关键一步</span>
             <h3>结算页填入优惠码</h3>
-            <p>进入 checkout 后，在 <b>Promo code / Voucher code</b> 输入框粘贴你的优惠码并点 Apply，确认<b>应付总额已下降</b>再付款。中国大陆考区自 2026 年 3 月起支持<b>支付宝、微信、信用卡</b>，且采用固定人民币价格：Academic / UKVI / Core 为 <b>¥2,252</b>，Home 为 <b>¥1,918</b>，不再随汇率浮动。</p>
+            <p>进入 checkout 后，在 <b>Promo code</b> 输入框粘贴领到的优惠码并点 Apply，页面金额会按 <b>88 折</b>更新，<b>确认金额变化后</b>再付款。支付支持 <b>VISA / MasterCard</b> 等国际信用卡，中国大陆考区自 2026 年 3 月起也支持<b>支付宝、微信</b>。固定人民币价：Academic / UKVI / Core 为 <b>¥2,252</b>，Home 为 <b>¥1,918</b>，不随汇率浮动。</p>
           </div>
         </article>
         <article class="step">
@@ -431,7 +458,7 @@
           <div class="step-body">
             <span class="tag">收尾</span>
             <h3>核对信息并保存凭证</h3>
-            <p>点 Submit order 后页面出现 <b>“You are booked!”</b>，请立即截图，并确认邮箱收到报名确认信（含时间、考点地址）。一天内未收到请查垃圾邮件。考试当天带<b>与报名信息完全一致的有效证件原件</b>，否则将被拒绝入场且不予退款。成绩通常在 <b>48 小时内</b>出，可免费无限次送分。</p>
+            <p>点 Submit order 后页面出现 <b>“You are booked!”</b>，请立即截图，并确认邮箱收到报名确认信（含考试时间、考点地址与入场须知）。一天内未收到请查垃圾邮件。考试当天带<b>与报名信息完全一致的有效证件原件</b>，否则将被拒绝入场且不予退款。成绩通常在 <b>48 小时内</b>出，可免费无限次送分。</p>
           </div>
         </article>
       </div>
@@ -448,28 +475,28 @@
       <div class="reveal">
         <div class="sec-no">Part 02 — Voucher</div>
         <h2>领券，只要<em>四步</em></h2>
-        <p class="sec-sub">优惠码不是「代报名」，它只是一串在官方结算页生效的折扣码。你自己报名，自己付款，折扣直接减在总价上。</p>
+        <p class="sec-sub">优惠码不是「代报名」，它只是一串在官方结算页生效的折扣码。优惠码由优秀PTE 企业微信人工发放，报名和付款仍由你自己完成，折扣直接减在总价上。</p>
 
         <div class="v-list" style="margin-top:38px">
           <div class="v-item">
             <div class="v-num">1</div>
             <div>
-              <h3>填写领取信息</h3>
-              <p>留下姓名、考试类型与计划考试月份。信息用于匹配当月可用的折扣码——不同月份、不同考试类型的折扣力度会变，先确认再领。</p>
+              <h3>扫码添加企业微信</h3>
+              <p>用微信扫下方二维码，添加优秀PTE 企业微信，发送「<b style="white-space:nowrap">报名优惠码</b>」。领码不收费，也不需要提供 myPTE 账号密码。</p>
             </div>
           </div>
           <div class="v-item">
             <div class="v-num">2</div>
             <div>
-              <h3>拿到专属优惠码</h3>
-              <p>你会收到一串 8–12 位的字母数字码。它<b>一码一单</b>，请在有效期内使用；过期或已被使用的码在结算页会提示无效，需要重新领取。</p>
+              <h3>收到优惠码说明</h3>
+              <p>企业微信会把优惠码和适用范围一并发给你。它<b>一码对应一次报名</b>，有效期限以发码时的说明为准；过期或已被使用的码在结算页会提示无效。</p>
             </div>
           </div>
           <div class="v-item">
             <div class="v-num">3</div>
             <div>
               <h3>先选考位，再进结算</h3>
-              <p>优惠码只能在<b>支付页</b>使用，不能抵扣已付款订单。所以顺序是：选好考点与场次 → Book this appointment → 进入 checkout → 在 <span class="kbd">Promo code</span> 框粘贴 → Apply。</p>
+              <p>优惠码只能在<b>付款页</b>使用，不能抵扣已付款订单。所以顺序是：选好考点与场次 → 点 Book → 进入 checkout → 在 <span class="kbd">Promo code</span> 框粘贴 → Apply。</p>
             </div>
           </div>
           <div class="v-item">
@@ -484,7 +511,7 @@
 
       <aside class="calc reveal d2" id="calc">
         <h3>算一下能省多少</h3>
-        <p class="hint">按官方人民币价估算，实际以结算页为准</p>
+        <p class="hint">按官方人民币价 × 88 折估算，实际以结算页为准</p>
 
         <div class="field">
           <label for="testType">考试类型</label>
@@ -527,19 +554,63 @@
     </div>
   </section>
 
+  <!-- CLAIM / QR -->
+  <section id="claim" class="claim-band">
+    <div class="wrap claim-grid">
+      <div class="reveal">
+        <div class="sec-no">Part 03 — Claim</div>
+        <h2>扫一下，<em>88 折</em>拿到手</h2>
+        <p class="sec-sub">优秀PTE 为 PTE 官方指定合作报名机构。领码不收费，扫码添加企业微信、发送「<span style="white-space:nowrap">报名优惠码</span>」即可；报名与付款仍由你自己在官网完成。</p>
+
+        <ul class="svc">
+          <li><b>88 折报名优惠码</b><span>适用于 PTE Academic、PTE Academic UKVI、PTE Core，限中国地区（含港澳台）考点使用。</span></li>
+          <li><b>报名全程指导</b><span>从注册账户、选考点考位，到付款填码，每一步卡住都可以直接问，不额外收费。</span></li>
+          <li><b>备考免费辅导</b><span>备考中遇到的题型问题、分数卡点、考前规划，加微信直接问。</span></li>
+        </ul>
+
+        <div class="claim-note">
+          <em>注意</em>
+          <p>优惠码只能在付款页填写，付款完成后不能补用；账户姓名与证件不一致，考试当天会被拒绝入场，费用也无法挽回。每个码的考试类型与有效期，以发码时的说明为准。</p>
+        </div>
+      </div>
+
+      <figure class="qr-card reveal d2">
+        <div class="qr-frame">
+          <img src="assets/rico-qr.png" alt="优秀PTE 企业微信二维码，扫码领取 PTE 88 折报名优惠码" width="540" height="706" loading="lazy">
+        </div>
+        <figcaption>
+          <b>微信扫码 · 添加企业微信</b>
+          <span>发送「报名优惠码」，人工发码 · 全程免费</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section id="faq">
     <div class="wrap faq-grid">
       <div class="reveal">
-        <div class="sec-no">Part 03 — FAQ</div>
+        <div class="sec-no">Part 04 — FAQ</div>
         <h2>报名前，<br>先看这几条</h2>
         <p class="sec-sub">关于优惠码、改期、出分的高频疑问。</p>
       </div>
 
       <div class="reveal d1">
         <details open>
+          <summary>领取优惠码需要付费吗？</summary>
+          <p>不需要。微信扫码添加优秀PTE 企业微信，发送「报名优惠码」即可领取，<b>报名指导和备考辅导同样免费</b>，也不会要求你提供 myPTE 账号密码。</p>
+        </details>
+        <details>
           <summary>优惠码可以在官网自己报名时用吗？</summary>
           <p>可以。优惠码就是官方结算页的折扣码，你自己注册、自己选考位、自己付款，在 <b>Promo code</b> 输入框使用即可，不需要把账号交给任何人。任何索要 myPTE 账号密码、承诺「保分」或「不用考试出成绩」的，都是骗局。</p>
+        </details>
+        <details>
+          <summary>我已经有 myPTE 账户了，还能用优惠码吗？</summary>
+          <p>可以。优惠码在<b>付款环节</b>使用，与账户注册时间无关。领到码后照常登录、选考位，在 checkout 填写即可。</p>
+        </details>
+        <details>
+          <summary>填了优惠码，金额没有变化怎么办？</summary>
+          <p>先检查码前后有没有多余空格，再确认报名的<b>考点在中国地区（含港澳台）</b>，且考试类型在适用范围内。仍然不生效，把付款页截图发给企业微信，由人工帮你排查。</p>
         </details>
         <details>
           <summary>一次考试能用几次优惠码？能叠加吗？</summary>
@@ -559,7 +630,7 @@
         </details>
         <details>
           <summary>这个页面是培生官方页面吗？</summary>
-          <p>不是。本页由第三方整理，报名流程、价格与政策信息参考培生 PTE 官方帮助中心与官网公告，<b>最终以 pearsonpte.com.cn 结算页与官方条款为准</b>。我们不代办报名，也不承诺任何分数。</p>
+          <p>不是。本页由优秀PTE 整理，报名流程、价格与政策信息参考培生 PTE 官方帮助中心与官网公告与<a href="https://pte.youshowedu.com/zh/blogs/pte-youhui-ma-baoming-shiyong-gonglue-2026" target="_blank" rel="noopener" style="color:var(--gold-bright);border-bottom:1px solid var(--line)">官方攻略原文</a>，<b>最终以 pearsonpte.com.cn 结算页与官方条款为准</b>。我们不代办报名，也不承诺任何分数。</p>
         </details>
       </div>
     </div>
@@ -570,9 +641,9 @@
     <div class="wrap reveal">
       <div class="sec-no" style="justify-content:center">Ready when you are</div>
       <h2>考位不等人，<br>价格可以<em>谈一谈</em>。</h2>
-      <p>先领码，再报名。省下的那两百多，够买两套模考。</p>
+      <p>先扫码领码，再回官网报名。省下的那两百多，够买两套模考。</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="https://pte.youshowedu.com" target="_blank" rel="noopener">去优秀PTE 领券 →</a>
+        <a class="btn btn-primary" href="#claim">扫码领取 88 折码 →</a>
         <a class="btn btn-ghost" href="#flow">再看一遍流程</a>
       </div>
     </div>
@@ -584,15 +655,15 @@
     <div class="f-inner">
       <div class="f-brand">
         <div class="brand"><span class="brand-mark">P</span><b>PTE VOUCHER</b></div>
-        <p>一个把 PTE 报名流程讲清楚的小站。非培生官方页面，不代办报名、不承诺分数，所有价格与政策以 pearsonpte.com.cn 官方结算页为准。</p>
+        <p>优秀PTE 整理的 PTE 报名与优惠码说明页，非培生官方页面。不代办报名、不承诺分数，价格与政策以 pearsonpte.com.cn 官方结算页为准。</p>
       </div>
       <div class="f-links">
         <div class="f-col">
           <span>本页</span>
           <a href="#flow">报名流程</a>
           <a href="#voucher">领券流程</a>
+          <a href="#claim">扫码领取</a>
           <a href="#calc">费用估算</a>
-          <a href="#faq">常见问题</a>
         </div>
         <div class="f-col">
           <span>官方</span>
@@ -601,6 +672,7 @@
         </div>
         <div class="f-col">
           <span>更多</span>
+          <a href="https://pte.youshowedu.com/zh/blogs/pte-youhui-ma-baoming-shiyong-gonglue-2026" target="_blank" rel="noopener">优惠码领取攻略</a>
           <a href="https://pte.youshowedu.com" target="_blank" rel="noopener">优秀PTE 模考</a>
           <a href="https://github.com/rico-c/PTE-Voucher" target="_blank" rel="noopener">GitHub</a>
         </div>
@@ -622,24 +694,6 @@
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-  /* copy voucher code */
-  const copyBtn = document.getElementById('copyBtn');
-  const codeText = document.getElementById('codeText');
-  copyBtn.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(codeText.textContent.trim());
-      copyBtn.textContent = '已复制';
-    } catch (err) {
-      const r = document.createRange();
-      r.selectNodeContents(codeText);
-      const sel = window.getSelection();
-      sel.removeAllRanges();
-      sel.addRange(r);
-      copyBtn.textContent = '请手动复制';
-    }
-    setTimeout(() => copyBtn.textContent = '复制', 1800);
-  });
 
   /* calculator */
   const typeEl = document.getElementById('testType');

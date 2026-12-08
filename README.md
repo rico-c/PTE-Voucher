@@ -4,7 +4,8 @@
 
 - 纯静态单页：`index.html`，无构建步骤、无依赖
 - 深色 editorial 风格，金色点缀，衬线大标题
-- 交互：滚动揭示、优惠码一键复制、考试费用估算器（次数 / 折扣联动）、FAQ 手风琴、移动端适配
+- 交互：滚动揭示、考试费用估算器（次数 / 折扣联动）、FAQ 手风琴、移动端适配
+- 转化：微信扫码领取 88 折优惠码（企业微信二维码，见 `assets/rico-qr.png`）
 
 ## 本地预览
 
@@ -37,10 +38,12 @@ git push
 
 | 位置 | 说明 |
 | --- | --- |
-| 优惠码示例 `YSPTE-88` | `index.html` 中 `#codeText`，替换为实际发放的码 |
+| 二维码 | `assets/rico-qr.png`（取自 pte.youshowedu.com/rico.png，企业微信名片） |
+| 二维码落位 | Hero 票券卡的「扫码领取」按钮 → `#claim` 区块右侧 `figure.qr-card` |
 | 考费价格 | 估算器 `#testType` 的 `value`（Academic / UKVI / Core 2252，Home 1918） |
+| 折扣力度 | 估算器 `#rate`（88 / 90 / 85 折），当前默认 88 折 |
+| 文案口径 | 参考 [官方攻略](https://pte.youshowedu.com/zh/blogs/pte-youhui-ma-baoming-shiyong-gonglue-2026) |
 | 停用 / 删除某条 FAQ | 直接增删 `<details>` 块 |
-| CTA 跳转 | 「去优秀PTE 领券」指向 `https://pte.youshowedu.com`，可换成实际领券页 |
 
 ## 免责声明
 
