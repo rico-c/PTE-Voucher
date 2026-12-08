@@ -17,25 +17,21 @@ python3 -m http.server 8080
 
 ## 部署到 GitHub Pages
 
-### 方式一：GitHub Actions（推荐，仓库已内置 workflow）
+仓库已开启 Pages，发布源为 **`main` 分支根目录**，推送即自动构建：
 
-1. 推送代码到 `main`：
+- 站点地址：<https://rico-c.github.io/PTE-Voucher/>
+- 分支与目录：`main` / `/ (root)`（见 Settings → Pages）
 
-   ```bash
-   git add .
-   git commit -m "feat: PTE voucher landing page"
-   git push -u origin main
-   ```
+之后每次改动只需：
 
-2. 打开仓库 **Settings → Pages**，把 **Source** 设为 **GitHub Actions**。
-3. 推送后 workflow `Deploy to GitHub Pages` 会自动跑完，站点地址为：
-   `https://rico-c.github.io/PTE-Voucher/`
+```bash
+git add .
+git commit -m "update: 内容调整"
+git push
+```
 
-### 方式二：从分支根目录发布
-
-**Settings → Pages → Source** 选 **Deploy from a branch**，分支 `main`、目录 `/ (root)`，保存即可。
-
-> `.nojekyll` 已包含，避免 Jekyll 处理静态资源出问题。
+> `.nojekyll` 已包含，避免 Jekyll 处理静态资源；`robots.txt` 与 `sitemap.xml` 已按上面的站点地址写好。
+> 若将来绑定自定义域名，记得同步修改这两个文件里的 URL。
 
 ## 内容维护
 
