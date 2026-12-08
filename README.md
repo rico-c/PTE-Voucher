@@ -7,6 +7,18 @@
 - 交互：滚动揭示、考试费用估算器（次数 / 折扣联动）、FAQ 手风琴、移动端适配
 - 转化：微信扫码领取 88 折优惠码（企业微信二维码，见 `assets/rico-qr.png`）
 
+## 领取 88 折优惠码
+
+微信扫码添加优秀PTE 企业微信，发送「报名优惠码」即可领取。**领码不收费**，报名全程指导与备考免费辅导同样免费；
+优惠码适用于 PTE Academic、PTE Academic UKVI、PTE Core，限中国地区（含港澳台）考点使用。
+
+![优秀PTE 企业微信二维码：扫码领取 PTE 报名 88 折优惠码](./assets/rico-qr.png)
+
+> 图片文件为 `assets/rico-qr.png`，与落地页 `#claim` 区块共用同一张图，替换时改这一个文件即可。
+
+规则细节与常见问题，见官方攻略：
+[PTE 报名 88 折优惠码：领取方式与报名全流程（2026）](https://pte.youshowedu.com/zh/blogs/pte-youhui-ma-baoming-shiyong-gonglue-2026)
+
 ## 本地预览
 
 直接用浏览器打开 `index.html`，或起一个静态服务：
@@ -38,14 +50,14 @@ git push
 
 | 位置 | 说明 |
 | --- | --- |
-| 二维码 | `assets/rico-qr.png`（取自 pte.youshowedu.com/rico.png，企业微信名片） |
+| 二维码 | `assets/rico-qr.png`（取自 pte.youshowedu.com/rico.png，企业微信名片）；本 README 以 Markdown 图片直接渲染 |
 | 二维码落位 | Hero 票券卡的「扫码领取」按钮 → `#claim` 区块右侧 `figure.qr-card` |
 | 考费价格 | 估算器 `#testType` 的 `value`（Academic / UKVI / Core 2252，Home 1918） |
 | 折扣力度 | 估算器 `#rate`（88 / 90 / 85 折），当前默认 88 折 |
-| 文案口径 | 参考 [官方攻略](https://pte.youshowedu.com/zh/blogs/pte-youhui-ma-baoming-shiyong-gonglue-2026) |
+| 文案口径 | 参考官方攻略：[PTE 报名 88 折优惠码：领取方式与报名全流程（2026）](https://pte.youshowedu.com/zh/blogs/pte-youhui-ma-baoming-shiyong-gonglue-2026) |
 | 停用 / 删除某条 FAQ | 直接增删 `<details>` 块 |
 
 ## 免责声明
 
-本页为第三方信息整理，**非培生官方页面**，不代办报名、不承诺分数。价格、改期退考政策与优惠码适用规则均以
+本页由优秀PTE 整理，**非培生官方页面**，不代办报名、不承诺分数。价格、改期退考政策与优惠码适用规则均以
 [pearsonpte.com.cn](https://www.pearsonpte.com.cn/) 官方结算页与条款为准。
