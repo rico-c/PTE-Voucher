@@ -17,7 +17,7 @@
 > 图片文件为 `assets/rico-qr.png`，与落地页 `#claim` 区块共用同一张图，替换时改这一个文件即可。
 
 规则细节与常见问题，见官方攻略：
-[PTE 报名 88 折优惠码：领取方式与报名全流程（2026）](https://pte.youshowedu.com/zh/blogs/pte-youhui-ma-baoming-shiyong-gonglue-2026)
+[PTE 报名88折优惠码领取方式2026](https://pte.youshowedu.com/zh/blogs/pte-youhui-ma-baoming-shiyong-gonglue-2026)
 
 [PTE 报名完整流程图解 2026](https://pte.youshowedu.com/zh/blogs/pte-test-booking)
 
